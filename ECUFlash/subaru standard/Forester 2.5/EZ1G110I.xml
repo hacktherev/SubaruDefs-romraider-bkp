@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- EZ1G110I : 2009 Forester 2.5X PZEV MT (USDM), SH7058, Denso. Software PF_07CYH4N Ver1.40r2.
+     Derived from EZ1G110J by matching this ROM's own table descriptors. Region shifts vs 110J:
+     cal 0xC0000-0xC2B00 = -0x1C, 0xC6000-0xCD9D0 = -0x24, 0xCD9D4-0xD1900 = -0xB4, 0xDC000+ = 0.
+     Code area (DTC flags 0x7A3F8, 0x1E588, 0x1F420, 0x85410) and checksum 0xFFB80 unchanged.
+     Per-cylinder timing comp is 14x5 on this ROM (110J is 14x7).
+     Omitted: Manifold Pressure Sensor CEL Delays (address could not be verified).
+     ecuid left blank: read it from the RomRaider logger on the car and fill it in. -->
+<rom>
+  <romid>
+    <xmlid>EZ1G110I</xmlid>
+    <internalidaddress>2004</internalidaddress>
+    <internalidstring>EZ1G110I</internalidstring>
+    <ecuid />
+    <year>09</year>
+    <market>USDM</market>
+    <make>Subaru</make>
+    <model>Forester</model>
+    <submodel>2.5X PZEV</submodel>
+    <transmission>MT</transmission>
+    <memmodel>SH7058</memmodel>
+    <checksummodule>subarudbw</checksummodule>
+    <flashmethod>subarucan</flashmethod>
+  </romid>
+  <include>32BITBASE</include>
+  <table name="Manifold Pressure Sensor Scaling" address="d1100" />
+  <table name="Manifold Pressure Sensor Limits (CEL)" address="d10cc" />
+  <table name="Primary Open Loop Fueling A" address="c9748">
+    <table name="X" address="c96f4" elements="11" />
+    <table name="Y" address="c9720" elements="10" />
+  </table>
+  <table name="Primary Open Loop Fueling B" address="c9818">
+    <table name="X" address="c97b8" elements="11" />
+    <table name="Y" address="c97e4" elements="13" />
+  </table>
+  <table name="Minimum Active Primary Open Loop Enrichment" address="c6a10" />
+  <table name="Front Oxygen Sensor Scaling" address="d162c">
+    <table name="Y" address="d15f8" elements="13" />
+  </table>
+  <table name="Front Oxygen Sensor Rich Limit" address="1f420" />
+  <table name="Front Oxygen Sensor Compensation (Atm. Pressure)" address="c24f0">
+    <table name="Y" address="c24e0" elements="4" />
+  </table>
+  <table name="CL Fueling Target Compensation A (Load)" address="ca258">
+    <table name="X" address="ca1e0" elements="11" />
+    <table name="Y" address="ca20c" elements="19" />
+  </table>
+  <table name="CL Fueling Target Compensation B (Load)" address="ca690">
+    <table name="X" address="ca618" elements="11" />
+    <table name="Y" address="ca644" elements="19" />
+  </table>
+  <table name="CL Fueling Target Compensation C (Load)" address="caae4">
+    <table name="X" address="caa68" elements="11" />
+    <table name="Y" address="caa94" elements="20" />
+  </table>
+  <table name="CL Fueling Target Compensation D (Load)" address="caf4c">
+    <table name="X" address="caed0" elements="11" />
+    <table name="Y" address="caefc" elements="20" />
+  </table>
+  <table name="CL Fueling Target Compensation (ECT)" address="c9f64">
+    <table name="X" address="c6d28" elements="16" />
+    <table name="Y" address="c9f58" elements="3" />
+  </table>
+  <table name="CL Fueling Target Compensation (ECT) Disable" address="c6874" />
+  <table name="CL to OL Delay A (Atm. Pressure)" address="c85c8">
+    <table name="Y" address="c85ac" elements="7" />
+  </table>
+  <table name="CL to OL Delay B (Atm. Pressure)" address="c85f4">
+    <table name="Y" address="c85d8" elements="7" />
+  </table>
+  <table name="CL to OL Transition with Delay (Accelerator)" address="c732c">
+    <table name="Y" address="c72ec" elements="16" />
+  </table>
+  <table name="CL to OL Transition with Delay Throttle Hysteresis" address="c6a14" />
+  <table name="CL to OL Transition with Delay (Base Pulse Width)" address="c858c">
+    <table name="Y" address="c854c" elements="16" />
+  </table>
+  <table name="CL to OL Transition with Delay BPW Hysteresis" address="c6a18" />
+  <table name="CL Delay Minimum (ECT)" address="c6a1c" />
+  <table name="CL Delay Maximum Engine Speed A" address="c6a28" />
+  <table name="CL Delay Maximum Engine Speed B" address="c6a24" />
+  <table name="CL Delay Engine Speed B Counter Threshold" address="c658e" />
+  <table name="CL Delay Maximum (Throttle) A" address="c6a20" />
+  <table name="CL Delay Throttle A Counter Threshold" address="c658c" />
+  <table name="CL Delay Maximum (Throttle) B (ECT)" address="c733c">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Injector Latency_" address="c9d80">
+    <table name="X" address="c9d60" elements="5" />
+    <table name="Y" address="c9d74" elements="3" />
+  </table>
+  <table name="Injector Flow Scaling" address="c6730" />
+  <table name="Per Injector Pulse Width Compensation A" address="c9930">
+    <table name="X" address="c98f4" elements="8" />
+    <table name="Y" address="c9914" elements="7" />
+  </table>
+  <table name="Per Injector Pulse Width Compensation B" address="c99a4">
+    <table name="X" address="c9968" elements="8" />
+    <table name="Y" address="c9988" elements="7" />
+  </table>
+  <table name="Per Injector Pulse Width Compensation C" address="c9a18">
+    <table name="X" address="c99dc" elements="8" />
+    <table name="Y" address="c99fc" elements="7" />
+  </table>
+  <table name="Per Injector Pulse Width Compensation D" address="c9a8c">
+    <table name="X" address="c9a50" elements="8" />
+    <table name="Y" address="c9a70" elements="7" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width A (ECT)" address="c765a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width B (ECT)" address="c767a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width C (ECT)" address="c769a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width D (ECT)" address="c76ba">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width E (ECT)" address="c76da">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width F (ECT)" address="c76fa">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width G (ECT)" address="c771a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width H (ECT)" address="c773a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel Injector Pulse Width I (ECT)" address="c775a">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Cranking Fuel IPW Compensation A (RPM)" address="c91c0">
+    <table name="X" address="c9190" elements="5" />
+    <table name="Y" address="c91a4" elements="7" />
+  </table>
+  <table name="Cranking Fuel IPW Compensation B (RPM)" address="c9270">
+    <table name="X" address="c9238" elements="5" />
+    <table name="Y" address="c924c" elements="9" />
+  </table>
+  <table name="Cranking Fuel IPW Compensation (MAP)" address="c6f20">
+    <table name="Y" address="c6ef8" elements="10" />
+  </table>
+  <table name="Cranking Fuel IPW Compensation (Accelerator)" address="c6f44">
+    <table name="Y" address="c6f2c" elements="6" />
+  </table>
+  <table name="Cranking Fuel IPW Compensation (IAT)" address="c6f60">
+    <table name="Y" address="c6f4c" elements="5" />
+  </table>
+  <table name="Overrun Fueling RPM Resume Threshold" address="c8d24">
+    <table name="X" address="c6d28" elements="16" />
+  </table>
+  <table name="Overrun Enrich RPM Delta Activation" address="c6be4" />
+  <table name="Overrun initial injector enrichment (pulsewidth)" address="c6be8" />
+  <table name="Overrun Fueling Cut Counter RPM Threshold" address="c6c54" />
+  <table name="Throttle Tip-in Enrichment A" address="c8bb4">
+    <table name="Y" address="c8b6c" elements="18" />
+  </table>
+  <table name="Throttle Tip-in Enrichment B" address="c8c20">
+    <table name="Y" address="c8bd8" elements="18" />
+  </table>
+  <table name="Minimum Tip-in Enrichment Activation" address="c6bf0" />
+  <table name="Minimum Tip-in Enrichment Activation (Throttle)" address="c6bec" />
+  <table name="Tip-in Enrichment Compensation (RPM)" address="c74f0">
+    <table name="Y" address="c74cc" elements="9" />
+  </table>
+  <table name="Tip-in Enrichment Compensation (MRP)" address="c7520">
+    <table name="Y" address="c74fc" elements="9" />
+  </table>
+  <table name="Tip-in Enrichment Compensation A (ECT)" address="c7529">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Compensation B (ECT)" address="c8c44">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Compensation C (ECT)" address="c8c64">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Compensation D (ECT)" address="c8ca4">
+    <table name="Y" address="c6d68" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Compensation D (ECT) Activation" address="c6bf4" />
+  <table name="Tip-in Enrichment Disable Applied Counter Threshold A (ECT)" address="c7539">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Disable Applied Counter Threshold B (ECT)" address="c7549">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Applied Counter Reset" address="c653c" />
+  <table name="Tip-in Enrichment Disable Throttle Cumulative Threshold A (ECT)" address="c8cc4">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Enrichment Disable Throttle Cumulative Threshold B (ECT)" address="c8ce4">
+    <table name="Y" address="c6d28" elements="16" />
+  </table>
+  <table name="Tip-in Throttle Cumulative Reset" address="c653d" />
+  <table name="A/F Learning #1 Limits" address="c6918" />
+  <table name="A/F Learning #1 Airflow Ranges" address="c6928" />
+  <table name="MAF Sensor Scaling" address="d1538">
+    <table name="Y" address="d1478" elements="48" />
+  </table>
+  <table name="Engine Load Limit (Maximum)" address="1e588" />
+  <table name="Engine Load Compensation Cruise (MP)" address="c29e4">
+    <table name="X" address="c2988" elements="11" />
+    <table name="Y" address="c29b4" elements="12" />
+  </table>
+  <table name="Engine Load Compensation Non-Cruise (MP)" address="c2ac4">
+    <table name="X" address="c2a68" elements="11" />
+    <table name="Y" address="c2a94" elements="12" />
+  </table>
+  <table name="Base Timing Primary Cruise" address="cdd24">
+    <table name="X" address="cdca0" elements="14" />
+    <table name="Y" address="cdcd8" elements="19" />
+  </table>
+  <table name="Base Timing Reference Cruise (AVCS related)" address="ce044">
+    <table name="X" address="cdfc0" elements="14" />
+    <table name="Y" address="cdff8" elements="19" />
+  </table>
+  <table name="Base Timing Primary Non-Cruise" address="cdeb4">
+    <table name="X" address="cde30" elements="14" />
+    <table name="Y" address="cde68" elements="19" />
+  </table>
+  <table name="Base Timing Reference Non-Cruise (AVCS related)" address="ce1d4">
+    <table name="X" address="ce150" elements="14" />
+    <table name="Y" address="ce188" elements="19" />
+  </table>
+  <table name="Base Timing Idle (In-Gear)(Above Speed Threshold)" address="cc496">
+    <table name="Y" address="cc294" elements="9" />
+  </table>
+  <table name="Base Timing Idle (In-Gear)(Below Speed Threshold)" address="cc48d">
+    <table name="Y" address="cc294" elements="9" />
+  </table>
+  <table name="Base Timing Idle (Neutral)" address="cc4c4">
+    <table name="Y" address="cc4a0" elements="9" />
+  </table>
+  <table name="Base Timing Idle Vehicle Speed Threshold" address="cc044" />
+  <table name="Knock Correction Advance Max Cruise" address="cd9a4">
+    <table name="X" address="cd920" elements="14" />
+    <table name="Y" address="cd958" elements="19" />
+  </table>
+  <table name="Knock Correction Advance Max Non-Cruise" address="cdb34">
+    <table name="X" address="cdab0" elements="14" />
+    <table name="Y" address="cdae8" elements="19" />
+  </table>
+  <table name="Timing Compensation (IAT)" address="cc630">
+    <table name="Y" address="cc5f0" elements="16" />
+  </table>
+  <table name="Timing Compensation (IAT) Activation" address="ce330">
+    <table name="X" address="ce2e0" elements="16" />
+    <table name="Y" address="ce320" elements="4" />
+  </table>
+  <table name="Timing Compensation A (ECT)" address="cc5ad">
+    <table name="Y" address="cc214" elements="16" />
+  </table>
+  <table name="Timing Compensation B (ECT)" address="cc5bd">
+    <table name="Y" address="cc214" elements="16" />
+  </table>
+  <table name="Timing Compensation C (ECT)" address="cc5cd">
+    <table name="Y" address="cc214" elements="16" />
+  </table>
+  <table name="Timing Compensation D (ECT)" address="cc5dd">
+    <table name="Y" address="cc214" elements="16" />
+  </table>
+  <table name="Timing Compensation Per Cylinder A" address="cd71c">
+    <table name="X" address="cd6d0" elements="14" />
+    <table name="Y" address="cd708" elements="5" />
+  </table>
+  <table name="Timing Compensation Per Cylinder B" address="cd7b0">
+    <table name="X" address="cd764" elements="14" />
+    <table name="Y" address="cd79c" elements="5" />
+  </table>
+  <table name="Timing Compensation Per Cylinder C" address="cd844">
+    <table name="X" address="cd7f8" elements="14" />
+    <table name="Y" address="cd830" elements="5" />
+  </table>
+  <table name="Timing Compensation Per Cylinder D" address="cd8d8">
+    <table name="X" address="cd88c" elements="14" />
+    <table name="Y" address="cd8c4" elements="5" />
+  </table>
+  <table name="Timing Comp Minimum Load (Per Cylinder)" address="cbe64" />
+  <table name="Timing Comp Maximum RPM (Per Cylinder)" address="cbe60" />
+  <table name="Timing Comp Minimum Coolant Temp (Per Cylinder)" address="cbe68" />
+  <table name="Feedback Correction Range (RPM)" address="cbe70" />
+  <table name="Feedback Correction Minimum Load_" address="ccc1c">
+    <table name="Y" address="ccc0c" elements="4" />
+  </table>
+  <table name="Feedback Correction Retard Value_" address="cd23c">
+    <table name="Y" address="cd208" elements="13" />
+  </table>
+  <table name="Feedback Correction Retard Limit" address="cbe84" />
+  <table name="Feedback Correction Negative Advance Value" address="cbe88" />
+  <table name="Feedback Correction Negative Advance Delay_" address="ccc58">
+    <table name="Y" address="ccc24" elements="13" />
+  </table>
+  <table name="Fine Correction Range (RPM)" address="cbf3c" />
+  <table name="Fine Correction Range (Load)" address="cbf4c" />
+  <table name="Fine Correction Rows (RPM)_" address="cbee4" />
+  <table name="Fine Correction Columns (Load)_" address="cbf04" />
+  <table name="Fine Correction Retard Value_" address="cd2a4">
+    <table name="Y" address="cd270" elements="13" />
+  </table>
+  <table name="Fine Correction Retard Limit" address="cbf30" />
+  <table name="Fine Correction Advance Value" address="cbf2c" />
+  <table name="Fine Correction Advance Limit" address="cbf28" />
+  <table name="Fine Correction Advance Delay" address="cbde6" />
+  <table name="Rough Correction Range (RPM)" address="cbea0" />
+  <table name="Rough Correction Range (Load)" address="cbeb0" />
+  <table name="Rough Correction Learning Delay (Increasing)_" address="ccc9c">
+    <table name="Y" address="ccc74" elements="10" />
+  </table>
+  <table name="Advance Multiplier (Initial)" address="cbec4" />
+  <table name="Advance Multiplier Step Value" address="cbec8" />
+  <table name="Requested Torque (Accelerator Pedal) SI-DRIVE Sport" address="ddf2c">
+    <table name="X" address="dde98" elements="17" />
+    <table name="Y" address="ddedc" elements="20" />
+  </table>
+  <table name="Requested Torque (Accelerator Pedal) SI-DRIVE Sport Sharp" address="de268">
+    <table name="X" address="de1d4" elements="17" />
+    <table name="Y" address="de218" elements="20" />
+  </table>
+  <table name="Requested Torque (Accelerator Pedal) SI-DRIVE Intelligent" address="de5a4">
+    <table name="X" address="de510" elements="17" />
+    <table name="Y" address="de554" elements="20" />
+  </table>
+  <table name="Target Throttle Plate Position Cruise (Requested Torque Ratio)" address="dcd9c">
+    <table name="X" address="dccdc" elements="28" />
+    <table name="Y" address="dcd4c" elements="20" />
+  </table>
+  <table name="Target Throttle Plate Position Non-Cruise (Requested Torque Ratio)" address="dd2bc">
+    <table name="X" address="dd1fc" elements="28" />
+    <table name="Y" address="dd26c" elements="20" />
+  </table>
+  <table name="Target Throttle Plate Position Maximum (Requested Torque Ratio)" address="dd7dc">
+    <table name="X" address="dd71c" elements="28" />
+    <table name="Y" address="dd78c" elements="20" />
+  </table>
+  <table name="Rev Limit (Fuel Cut)" address="c6c78" />
+  <table name="Rev Limit Fuel Resume (MP)" address="c6c80" />
+  <table name="Speed Limiting Enable (Fuel Cut)" address="c6cc4" />
+  <table name="Speed Limiting Disable (Fuel Cut)" address="c6ccc" />
+  <table name="Speed Limiting A (Throttle)" address="dc648" />
+  <table name="Speed Limiting B (Throttle)" address="dc660" />
+  <table name="Intake Temp Sensor Scaling" address="d1290">
+    <table name="Y" address="d1218" elements="30" />
+  </table>
+  <table name="Coolant Temp Sensor Scaling" address="d11a8">
+    <table name="Y" address="d1138" elements="28" />
+  </table>
+  <table name="Radiator Fan Modes A (ECT)" address="d18d0" />
+  <table name="Radiator Fan Modes B (ECT)" address="d18e0" />
+  <table name="Radiator Fan Modes (Veh. Speed)" address="d18f0" />
+  <table name="Idle Speed Target A" address="cf6a8">
+    <table name="Y" address="cf05c" elements="16" />
+  </table>
+  <table name="Idle Speed Target B" address="cf6e8">
+    <table name="Y" address="cf05c" elements="16" />
+  </table>
+  <table name="Idle Speed Target C" address="cf728">
+    <table name="Y" address="cf05c" elements="16" />
+  </table>
+  <table name="Idle Speed Target D" address="cf788">
+    <table name="Y" address="cf05c" elements="16" />
+  </table>
+  <table name="Idle Speed Stability A" address="d0400">
+    <table name="X" address="d03a0" elements="17" />
+    <table name="Y" address="d03e4" elements="7" />
+  </table>
+  <table name="Idle Speed Stability B" address="d0550">
+    <table name="X" address="d04f0" elements="17" />
+    <table name="Y" address="d0534" elements="7" />
+  </table>
+  <table name="Idle Airflow Min Target Decel Adder (RPM)" address="cf5f0">
+    <table name="X" address="cf5b0" elements="16" />
+  </table>
+  <table name="Idle Airflow Min Target Decel Adder Active Veh Speed A" address="cec10" />
+  <table name="Idle Airflow Min Target Decel Initial Idle Min Airflow A" address="cec18" />
+  <table name="Idle Airflow Min Target Decel Initial Idle Activation Max Mode Counter" address="ceabc" />
+  <table name="Idle Airflow Min Target Decel Ramping Adder Decreasing" address="cec3c" />
+  <table name="Idle Airflow Min Target Decel Ramping Adder Increasing" address="cec40" />
+  <table name="Ignition Dwell" address="d17a0">
+    <table name="X" address="d1758" elements="13" />
+    <table name="Y" address="d178c" elements="5" />
+  </table>
+  <table name="Force Pass Readiness Monitors_" address="85410" />
+  <table name="(P0000) PASS CODE (NO DTC DETECTED)" address="7a43d" />
+  <table name="(P0000) PASS CODE (NO DTC DETECTED)_" address="7a43e" />
+  <table name="(P0026) OSV SOLENOID VALVE CIRCUIT RANGE/PERF B1" address="7a48f" />
+  <table name="(P0028) OSV SOLENOID VALVE CIRCUIT RANGE/PERF B2" address="7a48c" />
+  <table name="(P0030) FRONT O2 SENSOR RANGE/PERF" address="7a462" />
+  <table name="(P0031) FRONT O2 SENSOR LOW INPUT" address="7a44c" />
+  <table name="(P0032) FRONT O2 SENSOR HIGH INPUT" address="7a44a" />
+  <table name="(P0037) REAR O2 SENSOR LOW INPUT" address="7a44b" />
+  <table name="(P0038) REAR O2 SENSOR HIGH INPUT" address="7a449" />
+  <table name="(P0068) MAP SENSOR RANGE/PERF" address="7a45d" />
+  <table name="(P0076) INTAKE VALVE CIRCUIT LOW (BANK 1)" address="7a491" />
+  <table name="(P0077) INTAKE VALVE CONTROL HIGH (BANK 1)" address="7a490" />
+  <table name="(P0082) INTAKE VALVE CONTROL LOW (BANK 2)" address="7a48e" />
+  <table name="(P0083) INTAKE VALVE CONTROL HIGH (BANK 2)" address="7a48d" />
+  <table name="(P0101) MAF SENSOR RANGE/PERF" address="7a45e" />
+  <table name="(P0102) MAF SENSOR LOW INPUT" address="7a3fd" />
+  <table name="(P0103) MAF SENSOR HIGH INPUT" address="7a3fe" />
+  <table name="(P0107) MAP SENSOR LOW INPUT" address="7a44d" />
+  <table name="(P0108) MAP SENSOR HIGH INPUT" address="7a44e" />
+  <table name="(P0111) IAT SENSOR RANGE/PERF" address="7a448" />
+  <table name="(P0112) IAT SENSOR LOW INPUT" address="7a446" />
+  <table name="(P0113) IAT SENSOR HIGH INPUT" address="7a447" />
+  <table name="(P0117) COOLANT TEMP SENSOR LOW INPUT" address="7a406" />
+  <table name="(P0118) COOLANT TEMP SENSOR HIGH INPUT" address="7a407" />
+  <table name="(P0122) TPS A LOW INPUT" address="7a404" />
+  <table name="(P0123) TPS A HIGH INPUT" address="7a405" />
+  <table name="(P0125) INSUFFICIENT COOLANT TEMP (FUELING)" address="7a409" />
+  <table name="(P0126) INSUFFICIENT COOLANT TEMP (OPERATION)" address="7a499" />
+  <table name="(P0128) THERMOSTAT MALFUNCTION" address="7a453" />
+  <table name="(P0131) FRONT O2 SENSOR LOW INPUT" address="7a440" />
+  <table name="(P0132) FRONT O2 SENSOR HIGH INPUT" address="7a442" />
+  <table name="(P0133) FRONT O2 SENSOR SLOW RESPONSE" address="7a42a" />
+  <table name="(P0134) FRONT O2 SENSOR NO ACTIVITY" address="7a460" />
+  <table name="(P0137) REAR O2 SENSOR LOW VOLTAGE" address="7a43f" />
+  <table name="(P0138) REAR O2 SENSOR HIGH VOLTAGE" address="7a444" />
+  <table name="(P0139) REAR O2 SENSOR SLOW RESPONSE" address="7a42b" />
+  <table name="(P0140) REAR O2 SENSOR NO ACTIVITY" address="7a4ac" />
+  <table name="(P0171) SYSTEM TOO LEAN" address="7a434" />
+  <table name="(P0172) SYSTEM TOO RICH" address="7a435" />
+  <table name="(P0181) FUEL TEMP SENSOR A RANGE/PERF" address="7a415" />
+  <table name="(P0182) FUEL TEMP SENSOR A LOW INPUT" address="7a413" />
+  <table name="(P0183) FUEL TEMP SENSOR A HIGH INPUT" address="7a414" />
+  <table name="(P0196) OIL TEMP SENSOR RANGE/PERF" address="7a492" />
+  <table name="(P0197) OIL TEMP SENSOR LOW" address="7a488" />
+  <table name="(P0198) OIL TEMP SENSOR HIGH" address="7a493" />
+  <table name="(P0222) TPS B LOW INPUT" address="7a46a" />
+  <table name="(P0223) TPS B HIGH INPUT" address="7a46b" />
+  <table name="(P0301) MISFIRE CYLINDER 1" address="7a436" />
+  <table name="(P0302) MISFIRE CYLINDER 2" address="7a437" />
+  <table name="(P0303) MISFIRE CYLINDER 3" address="7a438" />
+  <table name="(P0304) MISFIRE CYLINDER 4" address="7a439" />
+  <table name="(P0327) KNOCK SENSOR 1 LOW INPUT" address="7a402" />
+  <table name="(P0328) KNOCK SENSOR 1 HIGH INPUT" address="7a403" />
+  <table name="(P0335) CRANKSHAFT POS. SENSOR A MALFUNCTION" address="7a3f8" />
+  <table name="(P0336) CRANKSHAFT POS. SENSOR A RANGE/PERF" address="7a3f9" />
+  <table name="(P0340) CAMSHAFT POS. SENSOR A MALFUNCTION" address="7a3fb" />
+  <table name="(P0341) CAMSHAFT POS. SENSOR A RANGE/PERF" address="7a3fa" />
+  <table name="(P0400) EGR FLOW" address="7a433" />
+  <table name="(P0420) CAT EFFICIENCY BELOW THRESHOLD" address="7a430" />
+  <table name="(P0442) EVAP LEAK DETECTED (SMALL)" address="7a431" />
+  <table name="(P0447) EVAP VENT CONTROL CIRCUIT OPEN" address="7a428" />
+  <table name="(P0448) EVAP VENT CONTROL CIRCUIT SHORTED" address="7a429" />
+  <table name="(P0451) EVAP PRESSURE SENSOR RANGE/PERF" address="7a411" />
+  <table name="(P0452) EVAP PRESSURE SENSOR LOW INPUT" address="7a40f" />
+  <table name="(P0453) EVAP PRESSURE SENSOR HIGH INPUT" address="7a410" />
+  <table name="(P0456) EVAP LEAK DETECTED (VERY SMALL)" address="7a432" />
+  <table name="(P0457) EVAP LEAK DETECTED (FUEL CAP)" address="7a43c" />
+  <table name="(P0458) EVAP PURGE VALVE CIRCUIT LOW" address="7a425" />
+  <table name="(P0459) EVAP PURGE VALVE CIRCUIT HIGH" address="7a426" />
+  <table name="(P0461) FUEL LEVEL SENSOR RANGE/PERF" address="7a40c" />
+  <table name="(P0462) FUEL LEVEL SENSOR LOW INPUT" address="7a40a" />
+  <table name="(P0463) FUEL LEVEL SENSOR HIGH INPUT" address="7a40b" />
+  <table name="(P0464) FUEL LEVEL SENSOR INTERMITTENT" address="7a408" />
+  <table name="(P0500) VEHICLE SPEED SENSOR A" address="7a3ff" />
+  <table name="(P0506) IDLE CONTROL RPM LOWER THAN EXPECTED" address="7a41f" />
+  <table name="(P0507) IDLE CONTROL RPM HIGH THAN EXPECTED" address="7a420" />
+  <table name="(P0512) STARTER REQUEST CIRCUIT" address="7a40e" />
+  <table name="(P0600) SERIAL COMMUNICATION LINK" address="7a47a" />
+  <table name="(P0604) CONTROL MODULE RAM ERROR" address="7a3fc" />
+  <table name="(P0605) CONTROL MODULE ROM ERROR" address="7a47f" />
+  <table name="(P0607) CONTROL MODULE PERFORMANCE" address="7a472" />
+  <table name="(P0638) THROTTLE ACTUATOR RANGE/PERF" address="7a471" />
+  <table name="(P0700) TRANSMISSION CONTROL SYSTEM" address="7a48b" />
+  <table name="(P0851) NEUTRAL SWITCH INPUT LOW" address="7a412" />
+  <table name="(P0852) NEUTRAL SWITCH INPUT HIGH" address="7a416" />
+  <table name="(P1152) FRONT O2 SENSOR RANGE/PERF LOW B1 S1" address="7a42c" />
+  <table name="(P1153) FRONT O2 SENSOR RANGE/PERF HIGH B1 S1" address="7a42d" />
+  <table name="(P1160) ABNORMAL RETURN SPRING" address="7a46c" />
+  <table name="(P1400) FUEL TANK PRESSURE SOL. LOW" address="7a423" />
+  <table name="(P1420) FUEL TANK PRESSURE SOL. HIGH INPUT" address="7a424" />
+  <table name="(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM" address="7a427" />
+  <table name="(P1491) PCV (BLOWBY) FUNCTION PROBLEM" address="7a454" />
+  <table name="(P1492) EGR SOLENOID SIGNAL 1 MALFUNCTION (LOW)" address="7a417" />
+  <table name="(P1493) EGR SOLENOID SIGNAL 1 MALFUNCTION (HIGH)" address="7a418" />
+  <table name="(P1494) EGR SOLENOID SIGNAL 2 MALFUNCTION (LOW)" address="7a419" />
+  <table name="(P1495) EGR SOLENOID SIGNAL 2 MALFUNCTION (HIGH)" address="7a41a" />
+  <table name="(P1496) EGR SIGNAL 3 CIRCUIT LOW" address="7a41b" />
+  <table name="(P1497) EGR SOLENOID SIGNAL 3 MALFUNCTION (HIGH)" address="7a41c" />
+  <table name="(P1498) EGR SIGNAL 4 CIRCUIT LOW" address="7a41d" />
+  <table name="(P1499) EGR SIGNAL 4 CIRCUIT HIGH" address="7a41e" />
+  <table name="(P1519) IMRC STUCK CLOSED" address="7a4be" />
+  <table name="(P1520) IMRC CIRCUIT MALFUNCTION" address="7a4bd" />
+  <table name="(P1560) BACK-UP VOLTAGE MALFUNCTION" address="7a455" />
+  <table name="(P1602) CONTROL MODULE PROGRAMMING ERROR" address="7a4ae" />
+  <table name="(P1616) SBDS INTERACTIVE CODES" address="7a4bc" />
+  <table name="(P2096) POST CATALYST TOO LEAN B1" address="7a470" />
+  <table name="(P2097) POST CATALYST TOO RICH B1" address="7a479" />
+  <table name="(P2101) THROTTLE ACTUATOR CIRCUIT RANGE/PERF" address="7a46f" />
+  <table name="(P2102) THROTTLE ACTUATOR CIRCUIT LOW" address="7a46d" />
+  <table name="(P2103) THROTTLE ACTUATOR CIRCUIT HIGH" address="7a46e" />
+  <table name="(P2109) TPS A MINIMUM STOP PERF" address="7a469" />
+  <table name="(P2122) TPS D CIRCUIT LOW INPUT" address="7a476" />
+  <table name="(P2123) TPS D CIRCUIT HIGH INPUT" address="7a477" />
+  <table name="(P2127) TPS E CIRCUIT LOW INPUT" address="7a474" />
+  <table name="(P2128) TPS E CIRCUIT HIGH INPUT" address="7a475" />
+  <table name="(P2135) TPS A/B VOLTAGE" address="7a478" />
+  <table name="(P2138) TPS D/E VOLTAGE" address="7a473" />
+  <table name="(P2227) BARO. PRESSURE CIRCUIT RANGE/PERF" address="7a498" />
+  <table name="(P2228) BARO. PRESSURE CIRCUIT LOW INPUT" address="7a49b" />
+  <table name="(P2229) BARO. PRESSURE CIRCUIT HIGH INPUT" address="7a49a" />
+</rom>
