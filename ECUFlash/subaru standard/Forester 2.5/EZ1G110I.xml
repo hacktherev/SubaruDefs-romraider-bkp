@@ -5,13 +5,13 @@
      Code area (DTC flags 0x7A3F8, 0x1E588, 0x1F420, 0x85410) and checksum 0xFFB80 unchanged.
      Per-cylinder timing comp is 14x5 on this ROM (110J is 14x7).
      Omitted: Manifold Pressure Sensor CEL Delays (address could not be verified).
-     ecuid left blank: read it from the RomRaider logger on the car and fill it in. -->
+     ecuid 5C22187407 read from the ROM at 0xD195C (referenced by SSM init code). -->
 <rom>
   <romid>
     <xmlid>EZ1G110I</xmlid>
     <internalidaddress>2004</internalidaddress>
     <internalidstring>EZ1G110I</internalidstring>
-    <ecuid />
+    <ecuid>5C22187407</ecuid>
     <year>09</year>
     <market>USDM</market>
     <make>Subaru</make>
