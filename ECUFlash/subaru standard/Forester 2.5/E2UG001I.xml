@@ -5,13 +5,13 @@
      DTCs are mapped from this ROM's own DTC record table (flag array 0x8E26C, records 0x8E344), not copied from 001L.
      Omitted (address not verified on this ROM): idle base timing tables, ECT/IAT timing comp, O2 atm comp,
      MAP CEL delays/limits, throttle speed limiting, engine load max, O2 rich limit, readiness switch.
-     ecuid left blank: read it from the car. -->
+     ecuid 4E12048007 read from the ROM at 0xD0CC4 (referenced by SSM init code). -->
 <rom>
   <romid>
     <xmlid>E2UG001I</xmlid>
     <internalidaddress>2000</internalidaddress>
     <internalidstring>E2UG001I</internalidstring>
-    <ecuid />
+    <ecuid>4E12048007</ecuid>
     <year>06</year>
     <market>USDM</market>
     <make>Subaru</make>
